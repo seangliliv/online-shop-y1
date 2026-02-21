@@ -1,0 +1,3547 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ONLINE SHOP</title>
+    <!-- CSS LINK -->
+    <link rel="stylesheet" href="./Assets/styles/CSS/styles.css">
+    <!-- <link rel="stylesheet" href="./Assets/styles/CSS/product.css"> -->
+    <!-- BOOTSTRAP LINK -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-iYQeCzEYFbKjA/T2uDLTpkwGzCiq6soy8tYaI1GyVh/UjpbCx/TYkiZhlZB6+fzT" crossorigin="anonymous">
+    <!-- ICON  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css"
+        integrity="sha512-xh6O/CkQoPOWDdYTDqeRdPCVd1SpvCA9XXcUnZS2FmJNp1coAFzvtCN9BmamE+4aHK8yyUHUSCcJHgXloTyT2A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- FONTS  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Koulen&family=Lato:wght@100;300;400;700;900&family=Mouse+Memoirs&family=Open+Sans:wght@400;500;600&family=Poppins:wght@200;400;500;600&family=Roboto:wght@400;700&family=Titillium+Web:wght@400;600;700;900&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Koulen&family=Lato:wght@100;300;400;700;900&family=Mouse+Memoirs&family=Open+Sans:wght@400;500;600&family=Poppins:wght@200;400;500;600&family=Roboto:wght@400;700&family=Titillium+Web:wght@400;600;700;900&display=swap"
+        rel="stylesheet">
+
+    <!-- SWIPER LINK  -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css" />
+
+</head>
+
+<body>
+    <header>
+        <!-- --------------------------HEADER1------------------------- -->
+        <div class="header1">
+            <div class="container header1__container">
+                <div class="header1__left">
+                    <div class="lang dropdown">
+                        <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                            <img src="images/en.png">
+                            English
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">
+                                    <img src="images/en.png">
+                                    English
+                                </a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item" href="#">
+                                    <img src="images/kh.png">
+                                    Khmer
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="currency dropdown">
+                        <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                            USD $
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">USD</a></li>
+                            <li><a class="dropdown-item" href="#">Riel</a></li>
+                        </ul>
+                    </div>
+
+                </div>
+                <div class="header1__right">
+                    <a href="#">
+                        <i class="fa-solid fa-phone"></i>
+                        070 268 064
+                    </a>
+
+                </div>
+            </div>
+        </div>
+        <!-- --------------------------HEADER2------------------------- -->
+        <div class="header2" style="margin-top: 10px;">
+            <div class="header2__left">
+                <a href="#" id="menuBtn">
+                    <i class="fa-solid fa-bars burger" onclick="toggleDisplayMenu()"></i>
+                </a>
+                <img src="images/logo.png">
+            </div>
+            <div class="header2__middle">
+                <input class="search-bar" type="text" placeholder="Search">
+                <button class="search-button">
+                    <i class="fa-solid fa-magnifying-glass" style="color: white;"></i>
+                    <div class="tooltip">Search</div>
+                </button>
+            </div>
+            <div class="header2__right">
+                <button>
+                    <i class="fa-regular fa-heart">
+                        <sup>0</sup>
+                    </i>
+                </button>
+                <button>
+                    <i class="fa-regular fa-user dropdown">
+                        <ul class="dropdown-menu ">
+                            <li>
+                                <a class="dropdown-item header2-dropdown" href="sign-in.html">
+                                    <i class="fa-solid fa-right-to-bracket"></i>
+                                    Sign In
+                                </a>
+                            </li>
+                            <hr>
+                            <li>
+                                <a class="dropdown-item header2-dropdown" href="register.html">
+                                    <i class="fa-solid fa-user-plus"></i>
+                                    Sign Up
+                                </a>
+                            </li>
+                        </ul>
+                    </i>
+                </button>
+                <button>
+                    <i class="fa-solid fa-cart-shopping dropdown">
+                        <ul class="dropdown-menu">
+                            <li>
+                                <a class="dropdown-item header2-dropdown" href="#">
+                                    <i class="fa-solid fa-cart-arrow-down"></i>
+                                    Empty Cart
+                                </a>
+                            </li>
+                        </ul>
+                    </i>
+
+                </button>
+            </div>
+        </div>
+
+        <!--  -------------------------- START HEADER3-MENU-BAR----------   --------------- -->
+        <div class="header3" style="background-color: #e00020;">
+            <div class="container header3__container" id="header3__container">
+                <div class="header2__middle header3__respond">
+                    <input class="search-bar" type="text" placeholder="Search">
+                    <button class="search-button">
+                        <i class="fa-solid fa-magnifying-glass" style="color: white;"></i>
+                        <div class="tooltip">Search</div>
+                    </button>
+                </div>
+                <div class="categories">
+                    <a href="#" class="nav-link">
+                        <div class="categories__hero">
+                            <i class="fa-solid fa-bars icon icon1" onclick="categoryItem()"></i>
+                            <span>Categories</span>
+                            <i class="fa-solid fa-caret-down icon icon2" onclick="categoryItem()"></i>
+                        </div>
+                        <div class="section1__left dropend " id="categories-item-header">
+                            <ul class="categ__dropdown">
+                                <li class="dropdown dropend">
+                                    <a href="#">
+                                        <!-- <button type="button" class="btn btn-primary dropdown-toggle" data-bs-toggle="dropdown">
+                                            Dropend
+                                          </button> -->
+                                        <div data-bs-toggle="dropdown">
+                                            <img src="images/CATEGORIES1.png">
+                                            Food and Baverages
+                                            <i class="fa-solid fa-arrow-right"></i>
+                                        </div>
+                                        <ul class="categ__supdrop dropdown-menu">
+                                            <li>
+                                                <a href="#" class="dropdown-item">Seafood</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Chilled Processed food</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Sausage/ham/bologna/meatball</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Ready to cook/eat Products</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Eggs</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Dairy Products</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Frozen Food</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Alcohol</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Chocolate Beverages</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Coffee/Non-Dairy Creamer</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Essence and Healthy Drinks</a>
+                                            </li>
+                                        </ul>
+                                    </a>
+                                </li>
+                                <li class="dropdown dropend">
+                                    <a href="#">
+                                        <img src="images/CATEGORIES2.png">
+                                        HouseHold
+                                        <i class="fa-solid fa-arrow-right"></i>
+                                        <ul class="categ__supdrop dropdown-menu">
+                                            <li>
+                                                <a href="#" class="dropdown-item">Cleaning Product </a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Cookware</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Furniture/Storage</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Others Household</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Lighting</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Home Décor</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Kitchen</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Fab Cleaner</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Fab Enhancer</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Mask</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Tools</a>
+                                            </li>
+                                        </ul>
+                                    </a>
+                                </li>
+                                <li class="dropdown dropend">
+                                    <a href="#">
+                                        <img src="images/CATEGORIES3.png">
+                                        Electronics Appliances
+                                        <i class="fa-solid fa-arrow-right"></i>
+                                        <ul class="categ__supdrop dropdown-menu">
+                                            <li>
+                                                <a href="#" class="dropdown-item">Refrigerators/Freezers</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Bedding & Bathroom Accessories</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Mobile Accessories</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Audio</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Computer Accessories</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Accessories</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Mouse Pad</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Mouse</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Keyboard</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Headset</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Speaker</a>
+                                            </li>
+                                        </ul>
+                                    </a>
+                                </li>
+                                <li class="dropdown dropend">
+                                    <a href="#">
+                                        <img src="images/CATEGORIES6.png">
+                                        Health & Cosmetic
+                                        <i class="fa-solid fa-arrow-right"></i>
+                                        <ul class="categ__supdrop dropdown-menu">
+                                            <li>
+                                                <a href="#" class="dropdown-item">Facial Care</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">First Aid/Medical</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Skin Care</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Oral Care</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Personal Hygiene</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Hair Care</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Body Care</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Perfume</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Lip Stick</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Foundation</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Spray</a>
+                                            </li>
+                                        </ul>
+                                    </a>
+                                </li>
+                                <li class="dropdown dropend">
+                                    <a href="#">
+                                        <img src="images/CATEGORIES5.png">
+                                        Toy & Kid
+                                        <i class="fa-solid fa-arrow-right"></i>
+                                        <ul class="categ__supdrop dropdown-menu">
+                                            <li>
+                                                <a href="#" class="dropdown-item">Toys & Games</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Baby Gear</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Sports Toys & Outdoor Play</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Bay Personal Care</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Baby Fashion & Accessories</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Mother & Baby</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Daiper</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Wipes</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Water Bottle</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Milk Powder</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Wet Tissue</a>
+                                            </li>
+                                        </ul>
+                                    </a>
+                                </li>
+                                <li class="dropdown dropend">
+                                    <a href="#">
+                                        <img src="images/CATEGORIES7.png">
+                                        Book & Stationery
+                                        <i class="fa-solid fa-arrow-right"></i>
+                                        <ul class="categ__supdrop dropdown-menu">
+                                            <li>
+                                                <a href="#" class="dropdown-item">Folders/Filing Product</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Glue/Tape/Paking Equipment</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Office Furniture</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Paper</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Office Accessories</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Computer & Printer </a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Book</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Study Materials</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Calculator</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Color</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Cutter</a>
+                                            </li>
+                                        </ul>
+                                    </a>
+                                </li>
+                                <li class="dropdown dropend">
+                                    <a href="#" class="dropdown dropend">
+                                        <img src="images/CATEGORIES8.png">
+                                        Clothes
+                                        <i class="fa-solid fa-arrow-right"></i>
+                                        <ul class="categ__supdrop dropdown-menu">
+                                            <li>
+                                                <a href="#" class="dropdown-item">Baby Clothing</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Men's Clothing</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Children's Clothing</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Women Clothing</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">T-Shirt</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Dairy Products</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Short Pants</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Dress</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Trouser</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Hat</a>
+                                            </li>
+                                        </ul>
+                                    </a>
+                                </li>
+                                <li class="dropdown dropend">
+                                    <a href="#" class="dropdown dropend">
+                                        <img src="images/CATEGORIES9.png">
+                                        Automative
+                                        <i class="fa-solid fa-arrow-right"></i>
+                                        <ul class="categ__supdrop dropdown-menu">
+                                            <li>
+                                                <a href="#" class="dropdown-item">Motorcycle</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Moto Tires & Wheels</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Moto Parts & Accessories</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="dropdown-item">Oils & Fluids</a>
+                                            </li>
+                                        </ul>
+                                    </a>
+                                </li>
+                                <li class="dropdown dropend">
+                                    <a href="#" >
+                                        <img src="images/CATEGORIES10.png">
+                                        Service
+                                    </a>
+                                </li>
+                                <li class="dropdown dropend">
+                                    <a href="#">
+                                        <img src="images/CATEGORIES4.png">
+                                        Made in Cambodia
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                    </a>
+                </div>
+                <div class="nav__item">
+                    <ul class="items">
+                        <li class="nav-item">
+                            <a class="nav-link active text-light" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle text-light " href="#" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">All Brands</a>
+                            <ul class="dropdown-menu ">
+                                <li><a class="dropdown-item text-dark" href="#">Aishitoto</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">SOK KIM</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">ផ្ទះត្រចៀកកាំ</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">MUZ Brand Cambodia</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">SM International</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Brightsun Solar</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">TISSOT</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">PHSAR TECHNOLOGY</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">HWANG PUNG JUNG(HPJ)</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Filter Pro</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">SNM</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">BIODERMA</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Khemarak Drink Shop</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Prum Den Store</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Pigeon</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">C'BON COSMETIC JAPAN</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">AKEMI CAMBODIA</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">SUN FOREST</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Mistine Cambodia</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Wiz/Wiz Smart Light</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">21 STORE</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">KINO</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Spector Gear</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">VMINE TIME</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">WINE TIME</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Rohto Cambodia</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">VIVO CAMBODIA</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Unlock The Boardgame</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Okia Cambodia</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">7 MART 2500</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Madamk</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">LIFE GROWTH</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">YUL DIVERSITY</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">SELA PEPPER</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">VCN</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">TENAMYD CAMBODIA</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">SAMBA SHOES</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">TSMD</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">V-MEN</a></lHOMi>
+                                <li><a class="dropdown-item text-dark" href="#">CHHAY SAMBATH KONG</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">E-SANTE</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">SOFA MICHAEL</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">CASHIN WATER SOLUTION</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">BSG CAMBODIA</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">BLOOMING BEAUTY</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">2K Cambodia</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">THINK NATURE</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">HOME ASSISTANT CAMBODIA</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Ceragem Water Land</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">VERSACE</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active text-light" aria-current="page" href="#">All Sellers</a>
+                        </li>
+                        <li class="nav-item dropdown ">
+                            <a class="nav-link dropdown-toggle text-light" href="#" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Sellers Zone
+                            </a>
+                            <ul class="dropdown-menu ">
+                                <li><a class="dropdown-item text-dark" href="apply.html">Become a seller</a></li>
+                                <li><a class="dropdown-item text-dark" href="login.html">Seller Login</a></li>
+                            </ul>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <!--  -------------------------- END HEADER3-MENU-BAR------------------------- -->
+    </header>
+
+
+    <!-- ---------------------------- START SECTION1 (POSTER) ---------------------------- -->
+    <section class="section1">
+        <div class="container section1__container">
+            <div class="section1__left" id="categories-item">
+                <ul class="categ__dropdown">
+                    <li class="dropdown dropend">
+                        <a href="#">
+                            <!-- <button type="button" class="btn btn-primary dropdown-toggle" data-bs-toggle="dropdown">
+                                Dropend
+                              </button> -->
+                            <div data-bs-toggle="dropdown">
+                                <img src="images/CATEGORIES1.png">
+                                Food and Baverages
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+                            <ul class="categ__supdrop dropdown-menu">
+                                <li>
+                                    <a href="#" class="dropdown-item">Seafood</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Chilled Processed food</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Sausage/ham/bologna/meatball</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Ready to cook/eat Products</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Eggs</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Dairy Products</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Frozen Food</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Alcohol</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Chocolate Beverages</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Coffee/Non-Dairy Creamer</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Essence and Healthy Drinks</a>
+                                </li>
+                            </ul>
+                        </a>
+                    </li>
+                    <li class="dropdown dropend">
+                        <a href="#">
+                            <img src="images/CATEGORIES2.png">
+                            HouseHold
+                            <i class="fa-solid fa-arrow-right"></i>
+                            <ul class="categ__supdrop dropdown-menu">
+                                <li>
+                                    <a href="#" class="dropdown-item">Cleaning Product </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Cookware</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Furniture/Storage</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Others Household</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Lighting</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Home Décor</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Kitchen</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Fab Cleaner</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Fab Enhancer</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Mask</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Tools</a>
+                                </li>
+                            </ul>
+                        </a>
+                    </li>
+                    <li class="dropdown dropend">
+                        <a href="#">
+                            <img src="images/CATEGORIES3.png">
+                            Electronics Appliances
+                            <i class="fa-solid fa-arrow-right"></i>
+                            <ul class="categ__supdrop dropdown-menu">
+                                <li>
+                                    <a href="#" class="dropdown-item">Refrigerators/Freezers</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Bedding & Bathroom Accessories</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Mobile Accessories</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Audio</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Computer Accessories</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Accessories</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Mouse Pad</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Mouse</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Keyboard</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Headset</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Speaker</a>
+                                </li>
+                            </ul>
+                        </a>
+                    </li>
+                    <li class="dropdown dropend">
+                        <a href="#">
+                            <img src="images/CATEGORIES6.png">
+                            Health & Cosmetic
+                            <i class="fa-solid fa-arrow-right"></i>
+                            <ul class="categ__supdrop dropdown-menu">
+                                <li>
+                                    <a href="#" class="dropdown-item">Facial Care</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">First Aid/Medical</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Skin Care</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Oral Care</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Personal Hygiene</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Hair Care</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Body Care</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Perfume</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Lip Stick</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Foundation</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Spray</a>
+                                </li>
+                            </ul>
+                        </a>
+                    </li>
+                    <li class="dropdown dropend">
+                        <a href="#">
+                            <img src="images/CATEGORIES5.png">
+                            Toy & Kid
+                            <i class="fa-solid fa-arrow-right"></i>
+                            <ul class="categ__supdrop dropdown-menu">
+                                <li>
+                                    <a href="#" class="dropdown-item">Toys & Games</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Baby Gear</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Sports Toys & Outdoor Play</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Bay Personal Care</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Baby Fashion & Accessories</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Mother & Baby</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Daiper</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Wipes</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Water Bottle</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Milk Powder</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Wet Tissue</a>
+                                </li>
+                            </ul>
+                        </a>
+                    </li>
+                    <li class="dropdown dropend">
+                        <a href="#">
+                            <img src="images/CATEGORIES7.png">
+                            Book & Stationery
+                            <i class="fa-solid fa-arrow-right"></i>
+                            <ul class="categ__supdrop dropdown-menu">
+                                <li>
+                                    <a href="#" class="dropdown-item">Folders/Filing Product</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Glue/Tape/Paking Equipment</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Office Furniture</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Paper</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Office Accessories</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Computer & Printer </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Book</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Study Materials</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Calculator</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Color</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Cutter</a>
+                                </li>
+                            </ul>
+                        </a>
+                    </li>
+                    <li class="dropdown dropend">
+                        <a href="#" class="dropdown dropend">
+                            <img src="images/CATEGORIES8.png">
+                            Clothes
+                            <i class="fa-solid fa-arrow-right"></i>
+                            <ul class="categ__supdrop dropdown-menu">
+                                <li>
+                                    <a href="#" class="dropdown-item">Baby Clothing</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Men's Clothing</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Children's Clothing</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Women Clothing</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">T-Shirt</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Dairy Products</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Short Pants</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Dress</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Trouser</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Hat</a>
+                                </li>
+                            </ul>
+                        </a>
+                    </li>
+                    <li class="dropdown dropend">
+                        <a href="#" class="dropdown dropend">
+                            <img src="images/CATEGORIES9.png">
+                            Automative
+                            <i class="fa-solid fa-arrow-right"></i>
+                            <ul class="categ__supdrop dropdown-menu">
+                                <li>
+                                    <a href="#" class="dropdown-item">Motorcycle</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Moto Tires & Wheels</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Moto Parts & Accessories</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="dropdown-item">Oils & Fluids</a>
+                                </li>
+                            </ul>
+                        </a>
+                    </li>
+                    <li class="dropdown dropend">
+                        <a href="#" >
+                            <img src="images/CATEGORIES10.png">
+                            Service
+                        </a>
+                    </li>
+                    <li class="dropdown dropend">
+                        <a href="#">
+                            <img src="images/CATEGORIES4.png">
+                            Made in Cambodia
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="section1__right">
+                <div class="section1__right-top">
+                    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="true">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+                                class="active" aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                                aria-label="Slide 2"></button>
+                            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                                aria-label="Slide 3"></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="images/poster1.png" class="d-block">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="images/poster2.png" class="d-block">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="images/poster3.png" class="d-block">
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- ---------------------------- END SECTION1 (POSTER) ---------------------------- -->
+
+    <!-- ---------------------------- START SECTION2 (FEATURE) ---------------------------- -->
+    <div class="section2 ">
+        <div class="container section2__container">
+            <div class="heading-product">
+                <h1 class="type-product">FEATURE PRODUCTS</h1>
+                <button type="button" class="btn btn-outline-danger">View All</button>
+            </div>
+            <!-- feature-item  -->
+            <div class="card__item">
+                
+                <div class="sub__item">
+                    <a href="link.html"> 
+                        <div class="item__img">
+                            <img src="images/b3.jpg">
+                        </div>
+                    </a>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#"> BACKPACK </a>
+                        </div>
+                        <div class="item__price">10.00$</div>
+    
+                        <div class="item__btn">
+                            <a href="link.html"><button><i class="fa-regular fa-eye"></i>Quick View</button></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/sp2.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#"> UAG Case for AirPod​ 2|AirPod Pro</a>
+                        </div>
+                        <div class="item__price">11.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/sp7.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">Nike Shoes </a>
+                        </div>
+                        <div class="item__price">105.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/sp8.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">Blackview R3 Pro Smart Watch Upgrade Version Heart Rate Sleep Monitor Android Fitness Sports Watch for Men Women </a>
+                        </div>
+                        <div class="item__price">64.99$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/clothes3.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">ZANDO: Lady Crew-Neck T-Shirt </a>
+                        </div>
+                        <div class="item__price">11.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/sp4.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#"> Xiaomi Power Bank 3 20000mAh 50W PB200SZM 3 USB Type C Fast Charging Portable Mi Powerbank 20000 </a>
+                        </div>
+                        <div class="item__price">20.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/book2.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">ជួយខ្លួនឯង </a>
+                        </div>
+                        <div class="item__price">5.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/co5.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">[Missha] Suncreen: 
+                                All-Around Safe Block Aqua Sun Gel 50ml  </a>
+                        </div>
+                        <div class="item__price">16.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/clothes5.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">Lady Ribbed Top </a>
+                        </div>
+                        <div class="item__price">6.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/clothes13.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#"> Lady Long Sleeves Henley V-Neck Dress</a>
+                        </div>
+                        <div class="item__price">14.99$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/je5.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">[Blue Nile]: Diamond Stud Earrings |in 14k White Gold (1/4 ct. tw.) </a>
+                        </div>
+                        <div class="item__price">280.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/je11.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">[Blue Nile]:Black Onyx Pear Pendant
+                                with White Topaz Halo in Sterling Silver (18x8mm) </a>
+                        </div>
+                        <div class="item__price">150.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- ---------------------------- END SECTION2 (FEATURE) ---------------------------- -->
+
+    <!-- ---------------------------- START SECTION3 (RECOMMENDATION) ---------------------------- -->
+    <section class="section3">
+        <div class="container section3__container">
+            <div class="section3__left">
+                <div class="section3__left-top">
+                    <h1 class="section3__text">recommended <br> product</h1>
+                    <img src="images/e11.jfif">
+                    <br>
+                    <button><span>Buy Now</span></button>
+                </div>
+                <div class="section3__left-bottom">
+                    <div class="sub-section3__left-bottom">
+                        <img src="images/delivery.png">
+                        <h4>3 Days Free delivery</h4>
+                    </div>
+                    <div class="sub-section3__left-bottom">
+                        <img src="images/money.png">
+                        <h4>Money back guarantee</h4>
+                    </div>
+                    <div class="sub-section3__left-bottom">
+                        <img src="images/Genuine.png">
+                        <h4>100% Genuine Product</h4>
+                    </div>
+                    <div class="sub-section3__left-bottom">
+                        <img src="images/Payment.png">
+                        <h4>Authentic payment</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="section3__right">
+                <div class="heading-product">
+                    <h1 class="type-product">LATEST PRODUCTS</h1>
+                    <button type="button" class="btn btn-outline-danger">View All</button>
+                </div>
+                <div class="card__item">
+                    <div class="sub__item">
+                        <div class="item__img">
+                            <img src="images/sp1.jpg">
+                        </div>
+                        <div class="item__content">
+                            <div class="item__icon">
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                            <div class="item__name">
+                                <a href="#">​iphone 14 pro max: 512GB 6GB RAM</a>
+                            </div>
+                            <div class="item__price">1399.99$</div>
+                            <div class="item__btn">
+                                <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sub__item">
+                        <div class="item__img">
+                            <img src="images/sp2.jfif">
+                        </div>
+                        <div class="item__content">
+                            <div class="item__icon">
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                            <div class="item__name">
+                                <a href="#">
+                                    UAG Case for AirPod​ 2|AirPod Pro</a>
+                            </div>
+                            <div class="item__price">11.00$</div>
+                            <div class="item__btn">
+                                <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sub__item">
+                        <div class="item__img">
+                            <img src="images/sp3.jfif">
+                        </div>
+                        <div class="item__content">
+                            <div class="item__icon">
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                            <div class="item__name">
+                                <a href="#">APPLE AIRPOD PRO (HIGH COPY WITH POPUP MSG/LOCATE IN FIND MY IPHONE )</a>
+                            </div>
+                            <div class="item__price">15.00$</div>
+                            <div class="item__btn">
+                                <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sub__item">
+                        <div class="item__img">
+                            <img src="images/sp4.jfif">
+                        </div>
+                        <div class="item__content">
+                            <div class="item__icon">
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                            <div class="item__name">
+                                <a href="#">Xiaomi Power Bank 3 20000mAh 50W PB200SZM 3 USB Type C Fast Charging Portable Mi Powerbank 20000 External Battery Poverbank</a>
+                            </div>
+                            <div class="item__price">20.00$</div>
+                            <div class="item__btn">
+                                <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sub__item">
+                        <div class="item__img">
+                            <img src="images/sp5.jpg">
+                        </div>
+                        <div class="item__content">
+                            <div class="item__icon">
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                            <div class="item__name">
+                                <a href="#">Table</a>
+                            </div>
+                            <div class="item__price">14.00$</div>
+                            <div class="item__btn">
+                                <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sub__item">
+                        <div class="item__img">
+                            <img src="images/sp6.jfif">
+                        </div>
+                        <div class="item__content">
+                            <div class="item__icon">
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                            <div class="item__name">
+                                <a href="#">Rich Dad Poor Dad</a>
+                            </div>
+                            <div class="item__price">18.00$</div>
+                            <div class="item__btn">
+                                <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sub__item">
+                        <div class="item__img">
+                            <img src="images/sp7.jpg">
+                        </div>
+                        <div class="item__content">
+                            <div class="item__icon">
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                            <div class="item__name">
+                                <a href="#">nike shoes</a>
+                            </div>
+                            <div class="item__price">105.00$</div>
+                            <div class="item__btn">
+                                <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sub__item">
+                        <div class="item__img">
+                            <img src="images/sp8.jfif">
+                        </div>
+                        <div class="item__content">
+                            <div class="item__icon">
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                            <div class="item__name">
+                                <a href="#">Blackview R3 Pro Smart Watch Upgrade Version Heart Rate Sleep Monitor Android Fitness Sports Watch for Men Women</a>
+                            </div>
+                            <div class="item__price">64.99$</div>
+                            <div class="item__btn">
+                                <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ---------------------------- END SECTION3 (RECOMMENDATION) ---------------------------- -->
+
+    <!-- ---------------------------- START SECTION4A (CATEGORIES) ---------------------------- -->
+    <section class="section4a">
+        <div class="container section4__container swiper mySwiper">
+            <div class="heading-product">
+                <h1 class="type-product">CATEGORIES</h1>
+                <button type="button" class="btn btn-outline-danger">View All</button>
+            </div>
+            <div class="brand__item swiper-wrapper">
+                <div class="brand__item-card shadow swiper-slide">
+                    <img src="images/CATEGORIES1.png">
+                    <p>Food & Baverages</p>
+                </div>
+                <div class="brand__item-card shadow swiper-slide">
+                    <img src="images/CATEGORIES2.png">
+                    <p>Household</p>
+                </div>
+                <div class="brand__item-card swiper-slide shadow">
+                    <img src="images/CATEGORIES3.png">
+                    <p>Electonic Applinces</p>
+                </div>
+                <div class="brand__item-card swiper-slide shadow">
+                    <img src="images/CATEGORIES4.png">
+                    <p>Made in Cambodia</p>
+                </div>
+                <div class="brand__item-card swiper-slide shadow">
+                    <img src="images/CATEGORIES5.png">
+                    <p>Health & Cosmetic</p>
+                </div>
+                <div class="brand__item-card swiper-slide shadow">
+                    <img src="images/CATEGORIES6.png">
+                    <p>Toy & Kids</p>
+                </div>
+                <div class="brand__item-card swiper-slide shadow">
+                    <img src="images/CATEGORIES7.png">
+                    <p>Book & Stationery</p>
+                </div>
+                <div class="brand__item-card swiper-slide shadow">
+                    <img src="images/CATEGORIES8.png">
+                    <p>Clothes</p>
+                </div>
+                <div class="brand__item-card swiper-slide shadow">
+                    <img src="images/CATEGORIES9.png">
+                    <p>Fashion & Jewelry</p>
+                </div>
+                <div class="brand__item-card swiper-slide shadow">
+                    <img src="images/CATEGORIES10.png">
+                    <p>Automative</p>
+                </div>
+                <div class="brand__item-card swiper-slide shadow">
+                    <img src="images/CATEGORIES11.png">
+                    <p>Services</p>
+                </div>
+                <div class="brand__item-card swiper-slide shadow">
+                    <img src="images/CATEGORIES12.png">
+                    <p>Sports</p>
+                </div>
+
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+    <!-- ---------------------------- END SECTION4 (CATEGORIES) ---------------------------- -->
+
+    <!-- ---------------------------- START SECTION4B (Seller) ---------------------------- -->
+    <section class="section4b">
+        <div class="container section4__container swiper mySwiper">
+            <div class="heading-product">
+                <h1 class="type-product">SELLERS</h1>
+                <a href="page01.html"><button type="button" class="btn btn-outline-danger">View All</button></a>
+            </div>
+            <div class="brand__item swiper-wrapper ">
+                <div class="brand__item-card shadow swiper-slide">
+                    <img src="images/seller5.png">
+                    <p>Khmer Household..</p>
+                </div>
+                <div class="brand__item-card shadow swiper-slide">
+                    <img src="images/seller6.png">
+                    <p>ROHTO CAMBODIA</p>
+                </div>
+                <div class="brand__item-card swiper-slide shadow">
+                    <img src="images/seller4.png">
+                    <p>MALLSALA</p>
+                </div>
+                <div class="brand__item-card swiper-slide shadow">
+                    <img src="images/seller7.png">
+                    <p>XIAOMI Cambodia</p>
+                </div>
+                <div class="brand__item-card swiper-slide shadow">
+                    <img src="images/seller1.png">
+                    <p>Think Nature</p>
+                </div>
+                <div class="brand__item-card swiper-slide shadow">
+                    <img src="images/seller2.png">
+                    <p>Spector Gear</p>
+                </div>
+                <div class="brand__item-card swiper-slide shadow">
+                    <img src="images/seller3.png">
+                    <p>TSMD GROUP</p>
+                </div>
+                <div class="brand__item-card swiper-slide shadow">
+                    <img src="images/seller4.png">
+                    <p>NOVELS</p>
+                </div>
+                <div class="brand__item-card swiper-slide shadow">
+                    <img src="images/seller8.png">
+                    <p>SK Richest Attraction Co., LTD</p>
+                </div>
+                <div class="brand__item-card swiper-slide shadow">
+                    <img src="images/seller10.png">
+                    <p>Mindbook Store</p>
+                </div>
+                <div class="brand__item-card swiper-slide shadow">
+                    <img src="images/seller4.png">
+                    <p>Kinohimitsu Cambodia</p>
+                </div>
+                <div class="brand__item-card swiper-slide shadow">
+                    <img src="images/seller9.png">
+                    <p>21 Store</p>
+                </div>
+
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+    <!-- ---------------------------- END SECTION 5 (Sellers) ---------------------------- -->
+
+    <!-- ---------------------------- START SECTION6 (HOUSEHOLD) ---------------------------- -->
+    <section class="section6 mt-50">
+        <div class="container section5__container">
+            <div class="heading-product">
+                <h1 class="type-product">HOUSEHOLD</h1>
+                <button type="button" class="btn btn-outline-danger">View All</button>
+            </div>
+            <!-- HOUSEHOLD-item  -->
+            <div class="card__item">
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/ho1.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">សាប៊ូទឹកលេខ១</a>
+                        </div>
+                        <div class="item__price">10.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/ho2.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">​សាប៊ូទឹកTide</a>
+                        </div>
+                        <div class="item__price">8.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/ho3.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">សាប៊ូទឹកCLOROX</a>
+                        </div>
+                        <div class="item__price">7.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/ho4.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">សាប៊ូទឹកVanish</a>
+                        </div>
+                        <div class="item__price">5.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/ho5.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">SPA EASY-OFF</a>
+                        </div>
+                        <div class="item__price">4.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/ho6.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">ទឹកបាញ់កញ្ចក់</a>
+                        </div>
+                        <div class="item__price">2.50$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/ho7.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">​កាបូបខ្ចប់អាហារបំបាត់ខ្លិន</a>
+                        </div>
+                        <div class="item__price">3.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/ho8.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">​ដងជូតកញ្ចក់</a>
+                        </div>
+                        <div class="item__price">4.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/ho9.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">Pសាប៊ូទឹករូបទា</a>
+                        </div>
+                        <div class="item__price">2.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/ho10.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">​Presto</a>
+                        </div>
+                        <div class="item__price">2.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/ho11.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">Selpak</a>
+                        </div>
+                        <div class="item__price">2.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/ho12.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">Regina</a>
+                        </div>
+                        <div class="item__price">1.80$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- ---------------------------- END SECTION6 (HOUSEHOLD) ---------------------------- -->
+
+    <!-- ---------------------------- START SECTION7 (ELECTRONICS APPLIANCES) ---------------------------- -->
+    <section class="section7 mt-50">
+        <div class="container section7__container">
+            <div class="heading-product">
+                <h1 class="type-product">ELECTRONICS APPLIANCES</h1>
+                <button type="button" class="btn btn-outline-danger">View All</button>
+            </div>
+            <!-- ELECTRONICS APPLIANCES-item  -->
+            <div class="card__item">
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/e1.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">ឆ្នាំងអ៊ុតអគ្គីសនីNOVA</a>
+                        </div>
+                        <div class="item__price">15.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/e2.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">ឆ្នាំងអ៊ុតអគ្គីសនីក្ដៅល្អ</a>
+                        </div>
+                        <div class="item__price">16.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/e3.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">​ម៉ាស៊ីនបោកកគ</a>
+                        </div>
+                        <div class="item__price">280.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/e4.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">​ឆ្នាំងអប់កម្ដៅ</a>
+                        </div>
+                        <div class="item__price">140.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/e5.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">​កំសៀវដាំទឹកពិសេស</a>
+                        </div>
+                        <div class="item__price">14.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/e6.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">​ឆ្នាំងដុតនំខ្នាតតូច</a>
+                        </div>
+                        <div class="item__price">55.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/e7.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">​ម៉ាស៊ីនបោកកគ samsung</a>
+                        </div>
+                        <div class="item__price">260.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/e8.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">ឆ្នាំងដុតដោយប្រើខ្យល់ក្ដៅ</a>
+                        </div>
+                        <div class="item__price">48.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/e9.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">​ទូរទឹកកក</a>
+                        </div>
+                        <div class="item__price">270.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/e10.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">​ឆ្នាំងធ្វើនំ</a>
+                        </div>
+                        <div class="item__price">35.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/e11.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">​ម៉ាស៊ីនក្រឡុក</a>
+                        </div>
+                        <div class="item__price">30.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/e12.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">​ម៉ាស៊ីនឆុងកាហ្វេ</a>
+                        </div>
+                        <div class="item__price">10.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- ---------------------------- END SECTION7 (ELECTRONICS APPLIANCES) ---------------------------- -->
+
+    <!-- ---------------------------- START SECTION8 (HEALTH & COSMETIC) ---------------------------- -->
+    <section class="section7 mt-50">
+        <div class="container section8__container">
+            <div class="heading-product">
+                <h1 class="type-product">HEALTH & COSMETIC</h1>
+                <button type="button" class="btn btn-outline-danger">View All</button>
+            </div>
+            <!-- HEALTH & COSMETIC-item  -->
+            <div class="card__item">
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/co1.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">Lip Balm:
+                                intense moisture for dry lips</a>
+                        </div>
+                        <div class="item__price">17.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/co2.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">Compact Powder:
+                                light coverage setting compact powder</a>
+                        </div>
+                        <div class="item__price">35.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/co3.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">Lip Care Stick:
+                                moisturizing care for lips</a>
+                        </div>
+                        <div class="item__price">15.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/co4.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">Lip Brush:
+                                precision lip color applicator brush</a>
+                        </div>
+                        <div class="item__price">18.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/co5.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">[Missha] Suncreen: 
+                                All-Around Safe Block Aqua Sun Gel 50ml</a>
+                        </div>
+                        <div class="item__price">16.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/co6.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">[Klavuu]: 
+                                 Nourishing Care Lip Sleeping Pack Berry</a>
+                        </div>
+                        <div class="item__price">14.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/co7.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">[Isntree]: 
+                                Hyaluronic Acid Water Essence 50ml</a>
+                        </div>
+                        <div class="item__price">31.30$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/co8.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">[AXIS-Y] :
+                                Dark Spot Correcting Glow Serum 50ml</a>
+                        </div>
+                        <div class="item__price">25.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/co9.png">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">[COSRX] : 
+                                 Aloe Soothing Sun Cream 50ml</a>
+                        </div>
+                        <div class="item__price">14.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/co10.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">[Beauty of Joseon] Relief Sun : Rice + Probiotics Set (50ml*2ea)</a>
+                        </div>
+                        <div class="item__price">35.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/co11.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">[Mary&May]: Collagen Peptide Vital Mask (30ea)</a>
+                        </div>
+                        <div class="item__price">23.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/co12.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">[Mary&May] :Vitamin B.C.E Cleansing Balm 120g</a>
+                        </div>
+                        <div class="item__price">20.50$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- ---------------------------- END SECTION8 (HEALTH & COSMETIC) ---------------------------- -->
+
+    <!-- ---------------------------- START SECTION9 (BOOK & STATIONERY) ---------------------------- -->
+    <section class="section8 mt-50">
+        <div class="container section9__container">
+            <div class="heading-product">
+                <h1 class="type-product">BOOK & STATIONERY</h1>
+                <button type="button" class="btn btn-outline-danger">View All</button>
+            </div>
+            <!-- BOOK & STATIONERY-item  -->
+            <div class="card__item">
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/book1.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">ក្ដាប់ឪកាស</a>
+                        </div>
+                        <div class="item__price">5.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/book2.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">ជួយខ្លួនឯង</a>
+                        </div>
+                        <div class="item__price">5.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/book3.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">ថៅកែស្រី</a>
+                        </div>
+                        <div class="item__price">5.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/book4.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">រដ្ឋបុរសមហាអំណាចចិន</a>
+                        </div>
+                        <div class="item__price">5.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/book5.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">ច្នៃខ្លួនឯង</a>
+                        </div>
+                        <div class="item__price">5.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/book6.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">បេសកម្មប្ដូរស្លាប់</a>
+                        </div>
+                        <div class="item__price">5.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/book7.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">ផ្ដើមពីសូន្យ</a>
+                        </div>
+                        <div class="item__price">5.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/book8.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">កម្ទេចចិត្ដអាត្មានិយម</a>
+                        </div>
+                        <div class="item__price">5.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/book9.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">ប្រតិទិនទស្សនៈ៣៦៥ថ្ងៃ</a>
+                        </div>
+                        <div class="item__price">7.50$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/book10.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">អំណានជាអំណាច</a>
+                        </div>
+                        <div class="item__price">6.50$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/book11.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">កាដូជីវីត</a>
+                        </div>
+                        <div class="item__price">6.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/book12.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">ខ្ញុំខុសគេ</a>
+                        </div>
+                        <div class="item__price">4.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- ---------------------------- END SECTION9 (BOOK & STATIONERY) ---------------------------- -->
+
+    <!-- ---------------------------- START SECTION10 (CLOTHES) ---------------------------- -->
+    <section class="section8 mt-50">
+        <div class="container section10__container">
+            <div class="heading-product">
+                <h1 class="type-product">CLOTHES</h1>
+                <button type="button" class="btn btn-outline-danger">View All</button>
+            </div>
+            <!-- CLOTHES-item  -->
+            <div class="card__item">
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/clothes1.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">ZANDO: Lady Top</a>
+                        </div>
+                        <div class="item__price">13.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/clothes2.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">ZANDO: Lady High Waist Denim Long Trousers</a>
+                        </div>
+                        <div class="item__price">21.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/clothes3.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">ZANDO: Lady Crew-Neck T-Shirt</a>
+                        </div>
+                        <div class="item__price">11.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/clothes4.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">Men Long Sleeves Checked Overshirt</a>
+                        </div>
+                        <div class="item__price">25.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/clothes5.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">Lady Ribbed Top</a>
+                        </div>
+                        <div class="item__price">6.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/clothes6.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">Lady Ribbed Top</a>
+                        </div>
+                        <div class="item__price">17.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/clothes7.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">ZANDO: Flannel Overshirt</a>
+                        </div>
+                        <div class="item__price">35.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/clothes8.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">Men Jeans</a>
+                        </div>
+                        <div class="item__price">25.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/clothes9.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">T-shirt With Print</a>
+                        </div>
+                        <div class="item__price">16.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/clothes10.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">Slim Crop Suit Trousers</a>
+                        </div>
+                        <div class="item__price">22.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/clothes11.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">Men Short Sleeves Shirt</a>
+                        </div>
+                        <div class="item__price">27.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/clothes13.jpg">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">Lady Long Sleeves Henley V-Neck Dress</a>
+                        </div>
+                        <div class="item__price">14.99$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- ---------------------------- END SECTION10 (CLOTHES) ---------------------------- -->
+
+    <!-- ---------------------------- START SECTION11 (FASHION & JEWELRY) ---------------------------- -->
+    <section class="section8 mt-50">
+        <div class="container section11__container">
+            <div class="heading-product">
+                <h1 class="type-product">FASHION & JEWELRY</h1>
+                <button type="button" class="btn btn-outline-danger">View All</button>
+            </div>
+            <!-- FASHION & JEWELRY-item  -->
+            <div class="card__item">
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/je1.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">[Blue Nile]:Vintage-Inspired Freshwater Cultured Pearl and Diamond Teardrop Pendant</a>
+                        </div>
+                        <div class="item__price">731.25$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/je2.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">[Blue Nile]:Floating Diamond Eternity Hoop Earrings</a>
+                        </div>
+                        <div class="item__price">1676.50$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/je3.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">[Blue Nile]:French Pavé Diamond Eternity Ring |in 14k White Gold (1/4 ct. tw.)</a>
+                        </div>
+                        <div class="item__price">2093.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/je4.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">[Blue Nile]:Classic Wedding Ring</a>
+                        </div>
+                        <div class="item__price">472.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/je5.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">[Blue Nile]: Diamond Stud Earrings |in 14k White Gold (1/4 ct. tw.)</a>
+                        </div>
+                        <div class="item__price">280.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/je6.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">[Blue Nile]: Diamond Vintage-Inspired Teardrop Earrings |in 14k White Gold (1/3 ct. tw.)</a>
+                        </div>
+                        <div class="item__price">796.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/je7.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#"> [Blue Nile]:Diamond Halo Baguette Drop Earrings |
+                                in 14k White Gold (3/4 ct. tw.)</a>
+                        </div>
+                        <div class="item__price">1116.50$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/je8.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">[Blue Nile]:London Blue Topaz Elegant Halo Drop Earrings|
+                                in Sterling Silver (14x9mm)</a>
+                        </div>
+                        <div class="item__price">316.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/je9.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">[Blue Nile]:London Blue Topaz Elegant Halo Pendant|
+                                in Sterling Silver (14x9mm)</a>
+                        </div>
+                        <div class="item__price">250.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/je10.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">[Blue Nile]:Aquamarine, Tanzanite and White Sapphire Tower Pendant
+                                in Sterling Silver</a>
+                        </div>
+                        <div class="item__price">800.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/je11.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">[Blue Nile]:Black Onyx Pear Pendant
+                                with White Topaz Halo in Sterling Silver (18x8mm)</a>
+                        </div>
+                        <div class="item__price">150.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sub__item">
+                    <div class="item__img">
+                        <img src="images/je12.jfif">
+                    </div>
+                    <div class="item__content">
+                        <div class="item__icon">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="item__name">
+                            <a href="#">[Blue Nile]:Amethyst and White Sapphire Halo Oval Pendant
+                                in Sterling Silver (12x10mm)</a>
+                        </div>
+                        <div class="item__price">350.00$</div>
+                        <div class="item__btn">
+                            <button><i class="fa-regular fa-eye"></i>Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- ---------------------------- END SECTION11 (FASHION & JEWELRY) ---------------------------- -->
+
+    <!-- ---------------------------- START SECTION 12 (PRODUCT REVIEW) ---------------------------- -->
+    <section class="section12 mt-50">
+        <div class="container section12__container">
+            <div class="section12__left">
+                <div class="heading-product">
+                    <h1 class="type-product">Best sellings</h1>
+                    <button type="button" class="btn btn-outline-danger btn-sm">View All</button>
+                </div>
+                <div class="section12__item">
+                    <div class="section12__sub-item shadow">
+                        <img src="images/co1.jpg">
+                        <div class="item__name">
+                            <a href="#">Lip Balm:
+                                intense moisture for dry lips</a>
+                            <div class="item__price">17.00$</div>
+                        </div>
+                    </div>
+
+                    <div class="section12__sub-item shadow">
+                        <img src="images/co2.jpg">
+                        <div class="item__name">
+                            <a href="#">Compact Powder:
+                                light coverage setting compact powder </a>
+                            <div class="item__price">35.00$</div>
+                        </div>
+                    </div>
+
+                    <div class="section12__sub-item shadow">
+                        <img src="images/clothes1.jpg">
+                        <div class="item__name">
+                            <a href="#"> ZANDO: Lady Top</a>
+                            <div class="item__price">13.00$</div>
+                        </div>
+                    </div>
+
+                    <div class="section12__sub-item shadow">
+                        <img src="images/clothes2.jpg">
+                        <div class="item__name">
+                            <a href="#">ZANDO: Lady High Waist Denim Long Trousers </a>
+                            <div class="item__price">21.00$</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="section12__middle">
+                <div class="heading-product">
+                    <h1 class="type-product">New arrivals</h1>
+                    <button type="button" class="btn btn-outline-danger btn-sm">View All</button>
+                </div>
+                <div class="section12__item">
+                    <div class="section12__sub-item shadow">
+                        <img src="images/co1.jpg">
+                        <div class="item__name">
+                            <a href="#"> Lip Balm:
+                                intense moisture for dry lips</a>
+                            <div class="item__price">21.00$</div>
+                        </div>
+                    </div>
+
+                    <div class="section12__sub-item shadow">
+                        <img src="images/co3.jpg">
+                        <div class="item__name">
+                            <a href="#">Lip Care Stick:
+                                moisturizing care for lips</a>
+                            <div class="item__price">15.00$</div>
+                        </div>
+                    </div>
+
+                    <div class="section12__sub-item shadow">
+                        <img src="images/sp4.jfif">
+                        <div class="item__name">
+                            <a href="#">Xiaomi Power Bank 3 20000mAh 50W PB200SZM 3 USB Type C Fast Charging Portable Mi Powerbank 20000 </a>
+                            <div class="item__price">20.00$</div>
+                        </div>
+                    </div>
+
+                    <div class="section12__sub-item shadow">
+                        <img src="images/sp8.jfif">
+                        <div class="item__name">
+                            <a href="#">Blackview R3 Pro Smart Watch Upgrade Version Heart Rate Sleep  </a>
+                            <div class="item__price">64.99$</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="section12__right">
+                <div class="heading-product">
+                    <h1 class="type-product">Top rated</h1>
+                    <button type="button" class="btn btn-outline-danger btn-sm">View All</button>
+                </div>
+                <div class="section12__item">
+                    <div class="section12__sub-item shadow">
+                        <img src="images/co3.jpg">
+                        <div class="item__name">
+                            <a href="#"> Lip Care Stick:
+                                moisturizing care for lips</a>
+                            <div class="item__price">15.00$</div>
+                        </div>
+                    </div>
+
+                    <div class="section12__sub-item shadow">
+                        <img src="images/co7.jpg">
+                        <div class="item__name">
+                            <a href="#">[Isntree]: 
+                                Hyaluronic Acid Water Essence 50ml </a>
+                            <div class="item__price">31.30$</div>
+                        </div>
+                    </div>
+
+                    <div class="section12__sub-item shadow">
+                        <img src="images/co8.jpg">
+                        <div class="item__name">
+                            <a href="#">[AXIS-Y] :
+                                Dark Spot Correcting Glow Serum 50ml </a>
+                            <div class="item__price">25.00$</div>
+                        </div>
+                    </div>
+
+                    <div class="section12__sub-item shadow">
+                        <img src="images/co5.jpg">
+                        <div class="item__name">
+                            <a href="#">[Missha] Suncreen: 
+                                All-Around Safe Block Aqua Sun Gel 50ml </a>
+                            <div class="item__price">16.00$</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ---------------------------- END SECTION 9 (PRODUCT REVIEW) ---------------------------- -->
+
+    <!-- ------------------- START FOOTER------------------ -->
+
+  <!-- Footer -->
+  <footer class="text-center text-lg-start text-white " style="background-color: #121D2C; margin-top: 90px;">
+
+    <!-- Section: Links  -->
+    <section class="footer mt-50">
+      <div class="container text-center text-md-start pt-5">
+        <!-- Grid row -->
+        <div class="row">
+          <!-- Grid column -->
+          <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+            <!-- Content -->
+            <img src="images/logo.png" style="width: 200px;">
+            <h3>Download Our App</h3>
+            <div class="app">
+              <img src="images/apple_app.png">
+              <img src="images/google_app.png">
+            </div>
+            <!-- <hr class="mb-4 mt-0 d-inline-block mx-auto"
+                          style="width: 300px; background-color: #e00020; height: 5px" /> -->
+          </div>
+          <!-- Grid column -->
+
+          <!-- Grid column -->
+          <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+            <!-- Links -->
+            <h6 class="text-uppercase fw-bold">SPECIAL</h6>
+            <hr class="mb-4 mt-0 d-inline-block mx-auto" style="width: 60px; background-color: #e00020; height: 2px" />
+            <p>
+              <a href="#!" class="text-white">Feature Products</a>
+            </p>
+            <p>
+              <a href="#!" class="text-white">Lastest Products</a>
+            </p>
+            <p>
+              <a href="#!" class="text-white">Best Selling Products</a>
+            </p>
+            <p>
+              <a href="#!" class="text-white">Top Rated Products</a>
+            </p>
+            <p>
+              <a href="#!" class="text-white">All Brands</a>
+            </p>
+            <p>
+              <a href="#!" class="text-white">All Categories</a>
+            </p>
+          </div>
+          <!-- Grid column -->
+
+          <!-- Grid column -->
+          <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+            <!-- Links -->
+            <h6 class="text-uppercase fw-bold">Account and Shipping Info</h6>
+            <hr class="mb-4 mt-0 d-inline-block mx-auto" style="width: 100px; background-color: #e00020; height: 2px" />
+            <p>
+              <a href="#!" class="text-white">Profile Info</a>
+            </p>
+            <p>
+              <a href="#!" class="text-white">Wish List</a>
+            </p>
+            <p>
+              <a href="#!" class="text-white">Track Order</a>
+            </p>
+            <p>
+              <a href="#!" class="text-white">Address</a>
+            </p>
+            <p>
+              <a href="#!" class="text-white">Support Tackets</a>
+            </p>
+          </div>
+          <!-- Grid column -->
+
+          <!-- Grid column -->
+          <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+            <!-- Links -->
+            <h6 class="text-uppercase fw-bold">About Us</h6>
+            <hr class="mb-4 mt-0 d-inline-block mx-auto" style="width: 60px; background-color: #e00020; height: 2px" />
+            <p>
+              <a href="#!" class="text-white">About Company</a>
+            </p>
+            <p>
+              <a href="#!" class="text-white">FAQ</a>
+            </p>
+            <p>
+              <a href="#!" class="text-white">Terms and Conditions</a>
+            </p>
+            <p>
+              <a href="#!" class="text-white">Privacy Policy</a>
+            </p>
+            <p>
+              <a href="#!" class="text-white">Contact Us</a>
+            </p>
+          </div>
+          <!-- Grid column -->
+
+
+        </div>
+        <!-- Grid row -->
+      </div>
+    </section>
+    <!-- Section: Links  -->
+
+    <!-- Section: Social media -->
+    <section class="d-flex justify-content-between p-4" style="background-color: #888686">
+      <!-- Left -->
+      <div class="me-5">
+        <span>Get connected with us on social networks:</span>
+      </div>
+      <!-- Left -->
+
+      <!-- Right -->
+      <div>
+        <a href="" class="text-white me-4">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="" class="text-white me-4">
+          <i class="fab fa-twitter"></i>
+        </a>
+        <a href="" class="text-white me-4">
+          <i class="fab fa-google"></i>
+        </a>
+        <a href="" class="text-white me-4">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="" class="text-white me-4">
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="" class="text-white me-4">
+          <i class="fab fa-github"></i>
+        </a>
+      </div>
+      <!-- Right -->
+    </section>
+    <!-- Section: Social media -->
+
+    <!-- Copyright -->
+    <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.2)">
+      © 2022 Copyright:
+      <a class="text-white" href="#">Prak Sreypov & Seang Liliv</a>
+    </div>
+    <!-- Copyright -->
+  </footer>
+  <!-- Footer -->
+
+  <a href="#" class="to-top">
+    <i class="fas fa-chevron-up"></i>
+  </a>
+
+    <!-- JavaScript Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-u1OknCvxWvY5kfmNBILK2hRnQC3Pr17a+RTT6rIHI7NnikvbZlHgTPOOmMi466C8"
+        crossorigin="anonymous"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+    <script src="./Assets/scripts/main.js"></script>
+</body>
+
+</html>
